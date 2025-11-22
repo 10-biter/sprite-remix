@@ -1,0 +1,27 @@
+{
+    "name": "sprite-remix",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "Game Building Session Tutorials": "github:code-ninjas-home-office/game-building-session-tutorials#83e4f4ec86c0da3091f305d57e3dbb861a1affd4",
+        "pxt-skillmap-sample": "github:microsoft/pxt-skillmap-sample#b36c62725e3fe26fca25b64cf158878b5fccd9be"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "custom.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.62",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
